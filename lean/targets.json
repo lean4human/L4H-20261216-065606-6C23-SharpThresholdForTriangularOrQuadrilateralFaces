@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "2d022bc7a68d59aa8bf0bd7b9a918f8777adeaa082f1987dcbde575290f9695d",
-      "source": {
-        "revision": "aa2e625ddfba4f977a5b4afebee9a7c44c60acb6",
-        "path": "README.md",
-        "sha256": "42429a787e6c83c578933b8d58e7c7e6b3ce16c06491f7f4f50eefe39c7acba9",
-        "authors": [
-          "Gil Kalai"
-        ],
-        "locator": "Open Problem Garden, node 778, discussion 1, sharp threshold for pairs",
-        "prior_credit": "Gil Kalai answered the question of Perles and Shephard. The regular 120-cell gives sharpness."
-      },
       "reading": {
         "en": {
           "statement": "Every convex polytope of dimension at least five has a triangular or quadrilateral two-face. The threshold five is best possible.",
@@ -35,7 +23,43 @@
           "title": "三角形或四边形面的精确维数阈值",
           "value": "这一结果确定了只允许这两种多边形时所需的最小维数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Failure at four requires a witness of dimension exactly four once the upper bound holds.",
+        "correspondence": {
+          "conclusion": "Five works and four fails.",
+          "correspondence": "If any smaller threshold worked, then four would work by restriction. Every higher-dimensional polytope contains a five-face and faces of faces remain faces.",
+          "definitions": "Every face of a finite real convex hull is exposed. Its trace consists of all generators on a supporting hyperplane and spans the face by convex combinations. Traces preserve and reflect inclusion, even with redundant generators. The span of differences gives affine dimension. The zero functional includes the whole polytope. In dimension two the face lattice of a polygon is determined by its vertex count.",
+          "hypotheses": "There is no simplicity restriction.",
+          "reviewer": "site-review-UpaLUslex64r7EJ2tqLpF65wociGiiKt8KjsF9ayAsk",
+          "scope": "Both upper and lower bounds are part of the claim.",
+          "source_statement": "Every convex polytope of dimension at least five has a triangular or quadrilateral two-face. The threshold five is best possible."
+        },
+        "dependencies": "Monotonicity in the dimension threshold.",
+        "domains": "All real convex polytopes from a threshold on.",
+        "evidence": {
+          "audit_sha256": "21a2417a118dfe1952f642b9995e5c1c0b14f475287c13113348e53c57e30bca",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a5580578b0a37e017a31d8929b815effa0f16f947da0e1ce4a03154e844b8aa0"
+        },
+        "nonvacuity": "The regular 120-cell is such a witness.",
+        "preparer": "site-publication-aa2e625ddfba4f977a5b4afebee9a7c44c60acb6",
+        "reviewer": "site-review-UpaLUslex64r7EJ2tqLpF65wociGiiKt8KjsF9ayAsk",
+        "source_sha256": "42429a787e6c83c578933b8d58e7c7e6b3ce16c06491f7f4f50eefe39c7acba9",
+        "target_digest": "2d022bc7a68d59aa8bf0bd7b9a918f8777adeaa082f1987dcbde575290f9695d"
+      },
+      "source": {
+        "authors": [
+          "Gil Kalai"
+        ],
+        "locator": "Open Problem Garden, node 778, discussion 1, sharp threshold for pairs",
+        "path": "README.md",
+        "prior_credit": "Gil Kalai answered the question of Perles and Shephard. The regular 120-cell gives sharpness.",
+        "revision": "aa2e625ddfba4f977a5b4afebee9a7c44c60acb6",
+        "sha256": "42429a787e6c83c578933b8d58e7c7e6b3ce16c06491f7f4f50eefe39c7acba9"
+      },
+      "state": "ready",
+      "target_digest": "2d022bc7a68d59aa8bf0bd7b9a918f8777adeaa082f1987dcbde575290f9695d"
     }
   }
 }
