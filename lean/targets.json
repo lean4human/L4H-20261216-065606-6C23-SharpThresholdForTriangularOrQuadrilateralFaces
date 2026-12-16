@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065606-6C23-SharpThresholdForTriangularOrQuadrilateralFaces",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2d022bc7a68d59aa8bf0bd7b9a918f8777adeaa082f1987dcbde575290f9695d",
+      "source": {
+        "revision": "aa2e625ddfba4f977a5b4afebee9a7c44c60acb6",
+        "path": "README.md",
+        "sha256": "42429a787e6c83c578933b8d58e7c7e6b3ce16c06491f7f4f50eefe39c7acba9",
+        "authors": [
+          "Gil Kalai"
+        ],
+        "locator": "Open Problem Garden, node 778, discussion 1, sharp threshold for pairs",
+        "prior_credit": "Gil Kalai answered the question of Perles and Shephard. The regular 120-cell gives sharpness."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every convex polytope of dimension at least five has a triangular or quadrilateral two-face. The threshold five is best possible.",
+          "title": "The sharp threshold for triangles or quadrilaterals",
+          "value": "This determines the first threshold where the two prescribed polygon types suffice."
+        },
+        "zh": {
+          "statement": "每个维数至少为五的凸多胞体都有三角形或四边形二维面。五是最小的这类阈值。",
+          "title": "三角形或四边形面的精确维数阈值",
+          "value": "这一结果确定了只允许这两种多边形时所需的最小维数。"
+        }
+      }
+    }
+  }
 }
