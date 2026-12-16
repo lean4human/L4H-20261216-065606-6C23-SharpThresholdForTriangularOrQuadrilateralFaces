@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension five is included in the upper proposition and the entire four-dimensional counterexample is included in the negated lower proposition.",
+      "clause": "upper",
+      "conclusion": "From dimension five onward there must be a two-face with three or four vertices by the five-face restriction. Kalai's dimension-five small-face result propagates through five-faces in higher dimensions. The regular 120-cell violates it in dimension four, so the minimum is five.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. From dimension five onward there must be a two-face with three or four vertices by the five-face restriction.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Kalai's dimension-five small-face result propagates through five-faces in higher dimensions. The regular 120-cell violates it in dimension four, so the minimum is five.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. From dimension five onward there must be a two-face with three or four vertices by the five-face restriction.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. Dimension five is included in the upper proposition and the entire four-dimensional counterexample is included in the negated lower proposition.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. From dimension five onward there must be a two-face with three or four vertices by the five-face restriction.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension five is included in the upper proposition and the entire four-dimensional counterexample is included in the negated lower proposition.",
+      "clause": "polygon",
+      "conclusion": "All proper two-faces have five vertices, as required for the pentagonal faces of the example. Kalai's dimension-five small-face result propagates through five-faces in higher dimensions. The regular 120-cell violates it in dimension four, so the minimum is five.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. All proper two-faces have five vertices, as required for the pentagonal faces of the example.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Kalai's dimension-five small-face result propagates through five-faces in higher dimensions. The regular 120-cell violates it in dimension four, so the minimum is five.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. All proper two-faces have five vertices, as required for the pentagonal faces of the example.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. Dimension five is included in the upper proposition and the entire four-dimensional counterexample is included in the negated lower proposition.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. All proper two-faces have five vertices, as required for the pentagonal faces of the example.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension five is included in the upper proposition and the entire four-dimensional counterexample is included in the negated lower proposition.",
+      "clause": "sharp",
+      "conclusion": "The negation retains a four-dimensional witness, preventing an upper bound from being reported as a sharp threshold. Kalai's dimension-five small-face result propagates through five-faces in higher dimensions. The regular 120-cell violates it in dimension four, so the minimum is five.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The negation retains a four-dimensional witness, preventing an upper bound from being reported as a sharp threshold.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Kalai's dimension-five small-face result propagates through five-faces in higher dimensions. The regular 120-cell violates it in dimension four, so the minimum is five.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The negation retains a four-dimensional witness, preventing an upper bound from being reported as a sharp threshold.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. Dimension five is included in the upper proposition and the entire four-dimensional counterexample is included in the negated lower proposition.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The negation retains a four-dimensional witness, preventing an upper bound from being reported as a sharp threshold.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a5580578b0a37e017a31d8929b815effa0f16f947da0e1ce4a03154e844b8aa0",
+  "repository": "lean4human/L4H-20261216-065606-6C23-SharpThresholdForTriangularOrQuadrilateralFaces",
+  "reviewer_operation": "site-review-UpaLUslex64r7EJ2tqLpF65wociGiiKt8KjsF9ayAsk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Kalai's dimension-five small-face result propagates through five-faces in higher dimensions. The regular 120-cell violates it in dimension four, so the minimum is five. The Lean target covers the assigned passage with its dimensional and combinatorial scope accounted for.",
+  "source_digest": "42429a787e6c83c578933b8d58e7c7e6b3ce16c06491f7f4f50eefe39c7acba9",
+  "target_id": "proposition"
+}
